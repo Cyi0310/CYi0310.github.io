@@ -124,6 +124,24 @@ export const projects = [
         date: "Mar, 2020 ~ Jun, 2020",
         download: "https://drive.google.com/drive/folders/1W7ZzPT9kxFKSASfGxyABnAyLj75403vB?usp=sharing",
         link: "https://youtu.be/-kCuoCW7mFw?si=oDKcViBxEC0EyCBU"
+    },
+    // 其他專案 (YouTube 播放清單)，請固定放在最後一個，新專案加在它前面
+    {
+        title: {
+            'zh-TW': "其他專案...",
+            'en-US': "Other Projects...",
+            'ja-JP': "その他のプロジェクト..."
+        },
+        desc: {
+            'zh-TW': "這邊放置了目前為止的專案以及練習作品，可至YouTube的播放清單觀看。",
+            'en-US': "Here are my projects and practice works so far. You can watch them in my YouTube playlist.",
+            'ja-JP': "これまでのプロジェクトや練習作品をまとめています。YouTubeの再生リストからご覧いただけます。"
+        },
+        tags: ["YouTube Playlist"],
+        image: "assets/images/MoreProjects.png",
+        date: "",
+        download: "",
+        link: "https://youtube.com/playlist?list=PLFWEdosP3SXA&si=8V446ynRd78sboiV"
     }
 ];
 
