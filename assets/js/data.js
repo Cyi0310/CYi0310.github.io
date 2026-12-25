@@ -121,7 +121,7 @@ export const projects = [
         },
         tags: ["C#", "Unity"],
         image: "assets/images/Abyss.png",
-        date: "Sep 30, 2021",
+        date: "Mar, 2020 ~ Jun, 2020",
         download: "https://drive.google.com/drive/folders/1W7ZzPT9kxFKSASfGxyABnAyLj75403vB?usp=sharing",
         link: "https://youtu.be/-kCuoCW7mFw?si=oDKcViBxEC0EyCBU"
     }
